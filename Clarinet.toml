@@ -5,18 +5,18 @@ authors = []
 telemetry = false
 cache_dir = './.cache'
 requirements = []
-[contracts.community-learning]
-path = 'contracts/community-learning.clar'
+[contracts.skill-inventory]
+path = 'contracts/skill-inventory.clar'
 clarity_version = 2
 epoch = 2.5
 
-[contracts.knowledge-exchange]
-path = 'contracts/knowledge-exchange.clar'
+[contracts.service-credits]
+path = 'contracts/service-credits.clar'
 clarity_version = 2
 epoch = 2.5
 
-[contracts.skill-registry]
-path = 'contracts/skill-registry.clar'
+[contracts.quality-assurance]
+path = 'contracts/quality-assurance.clar'
 clarity_version = 2
 epoch = 2.5
 [repl.analysis]
